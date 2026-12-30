@@ -4,7 +4,7 @@
   "description": "An authentication advertisement contains at most sixteen methods.",
   "drafts": [
     "draft-kavian-agent-enrollment-protocol-05",
-    "draft-kavian-aep-did-web-identity-method-00"
+    "draft-kavian-aep-did-web-identity-method-01"
   ],
   "category": "inspect",
   "applicability": {

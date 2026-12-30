@@ -16,7 +16,7 @@
   "description": "An authenticated caller asks the Platform to sign an AEP client assertion for a Service-scoped Agent DID.",
   "drafts": [
     "draft-kavian-aep-platform-hosted-identity-01",
-    "draft-kavian-aep-did-web-identity-method-00"
+    "draft-kavian-aep-did-web-identity-method-01"
   ],
   "expected": { "idempotency_key_header": "01J0AEPSIGNINITIAL0000000001" },
   "id": "sign-request",

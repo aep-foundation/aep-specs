@@ -76,11 +76,9 @@ as <code>draft-03</code>. Inspect every match rather than applying an unreviewed
 <p>Retain an old revision reference only when it intentionally identifies an immutable historical<br />
 publication. Confirm that reason during review.</p>
 
-<p>When the public website contains InFlow-generated per-draft pages under <code>docs/draft/</code>, treat every<br />
-affected page as part of the revision. Use the owning website process to regenerate those pages and<br />
-inspect its manifest of committed outputs. AEP can publish multiple draft pages, so verify the page<br />
-for every revised draft as well as navigation that links the complete draft set. The normal IETF<br />
-render target does not own these pages; do not hand-edit their generated HTML.</p>
+<p>The public pages under <code>docs/draft/</code> come from InFlow’s website templates, not from<br />
+<code>make -C ietf render</code>. A stale template can overwrite a corrected page on the next site build.<br />
+Do not hand-edit generated HTML.</p>
 
 <h2 id="5-render-the-committed-artifacts">5. Render The Committed Artifacts</h2>
 
@@ -93,6 +91,17 @@ make -C ietf render
 <p>The render target creates ignored XML, text, HTML, and PDF files under <code>artifacts/</code>. It also<br />
 regenerates the committed website index, examples, schemas, and conformance material under <code>docs/</code>.<br />
 Review every committed generated-file change.</p>
+
+<p>For every revised draft, check the source template that produces its page under <code>docs/draft/</code>:</p>
+
+<ol>
+  <li>Compare the template with the rendered draft. Check the full document name and revision,<br />
+publication and expiration dates, and the revision and date of each cited Internet-Draft.</li>
+  <li>Correct any differences in the source template and regenerate the page with the website<br />
+publisher. Repeat this step if the submission date changes.</li>
+  <li>Check the generated page against the rendered draft, review <code>docs/.inflow-manifest</code> and the<br />
+Git diff, and verify navigation and download links. Confirm unrelated draft pages are unchanged.</li>
+</ol>
 
 <h2 id="6-validate-the-revision">6. Validate The Revision</h2>
 

@@ -16,7 +16,7 @@
   "description": "A Platform returns distinct opaque Agent DIDs for the same Agent when provisioning identities for two unrelated Services.",
   "drafts": [
     "draft-kavian-aep-platform-hosted-identity-01",
-    "draft-kavian-aep-did-web-identity-method-00"
+    "draft-kavian-aep-did-web-identity-method-01"
   ],
   "expected": {
     "first_response": {

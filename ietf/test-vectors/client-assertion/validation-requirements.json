@@ -4,7 +4,7 @@
   "description": "Agents emit the mandatory JOSE header and bounded claims while Services reject identity, lifetime, and protected-resource binding failures.",
   "drafts": [
     "draft-kavian-agent-enrollment-protocol-05",
-    "draft-kavian-aep-did-web-identity-method-00"
+    "draft-kavian-aep-did-web-identity-method-01"
   ],
   "category": "client-assertion",
   "applicability": {

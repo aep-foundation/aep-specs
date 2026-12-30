@@ -13,7 +13,7 @@ ALLOWED_DRAFTS = %w[
   draft-kavian-aep-oauth-session-credential-05
   draft-kavian-aep-api-key-session-credential-05
   draft-kavian-aep-basic-session-credential-05
-  draft-kavian-aep-did-web-identity-method-00
+  draft-kavian-aep-did-web-identity-method-01
   draft-kavian-aep-platform-hosted-identity-01
   draft-kavian-aep-service-documents-00
 ].freeze
@@ -97,7 +97,7 @@ Dir[VECTOR_ROOT.join("**/*.json")].sort.each do |path|
   elsif executable_profiles.include?("claims") && !data["drafts"].include?("draft-kavian-aep-claims-01")
     errors << "#{rel}: claims profile vectors must cover the Claims draft"
   end
-  if file.read.include?("did:web") && !data["drafts"].include?("draft-kavian-aep-did-web-identity-method-00")
+  if file.read.include?("did:web") && !data["drafts"].include?("draft-kavian-aep-did-web-identity-method-01")
     errors << "#{rel}: did:web vectors must cover the did:web identity-method draft"
   end
   errors << "#{rel}: input must be an object" unless data["input"].is_a?(Hash)

@@ -1,7 +1,8 @@
 ---
 title: "The did:web Identity Method for the Agent Enrollment Protocol"
 abbrev: "AEP did:web"
-docname: draft-kavian-aep-did-web-identity-method-00
+docname: draft-kavian-aep-did-web-identity-method-01
+date: 2026-12-30
 category: std
 ipr: trust200902
 submissiontype: IETF
@@ -28,9 +29,9 @@ normative:
   AEP-CORE:
     title: "The Agent Enrollment Protocol"
     target: https://datatracker.ietf.org/doc/draft-kavian-agent-enrollment-protocol/
-    date: 2026-06-27
+    date: 2026-10-31
     seriesinfo:
-      Internet-Draft: draft-kavian-agent-enrollment-protocol-02
+      Internet-Draft: draft-kavian-agent-enrollment-protocol-05
     author:
       - ins: N. Kavian
         name: N. Kavian

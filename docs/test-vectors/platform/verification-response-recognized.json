@@ -16,7 +16,7 @@
   "description": "A Platform returns a recognized hosted verification result without requiring the Service to resolve the Agent DID locally.",
   "drafts": [
     "draft-kavian-aep-platform-hosted-identity-01",
-    "draft-kavian-aep-did-web-identity-method-00"
+    "draft-kavian-aep-did-web-identity-method-01"
   ],
   "expected": {
     "agent_did": "did:web:p.example:a:4Yf7p2xQd9",

@@ -6,8 +6,8 @@
   "version": "1.0.0",
   "wire_identifier": "did:web",
   "specification": {
-    "draft": "draft-kavian-aep-did-web-identity-method-00",
-    "path": "ietf/specs/identity-methods/draft-kavian-aep-did-web-identity-method-00.md",
+    "draft": "draft-kavian-aep-did-web-identity-method-01",
+    "path": "ietf/specs/identity-methods/draft-kavian-aep-did-web-identity-method-01.md",
     "datatracker": "https://datatracker.ietf.org/doc/draft-kavian-aep-did-web-identity-method/"
   },
   "summary": "DID Web identity method for AEP client assertions.",

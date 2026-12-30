@@ -4,7 +4,7 @@
   "description": "An Agent accepts syntactically valid unknown bindings, commands, and additive fields without inferring support.",
   "drafts": [
     "draft-kavian-agent-enrollment-protocol-05",
-    "draft-kavian-aep-did-web-identity-method-00"
+    "draft-kavian-aep-did-web-identity-method-01"
   ],
   "category": "inspect",
   "applicability": {

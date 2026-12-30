@@ -4,7 +4,7 @@
   "description": "Claim names, grant types, and extension identifiers use their defined wire syntaxes.",
   "drafts": [
     "draft-kavian-agent-enrollment-protocol-05",
-    "draft-kavian-aep-did-web-identity-method-00"
+    "draft-kavian-aep-did-web-identity-method-01"
   ],
   "category": "inspect",
   "applicability": {

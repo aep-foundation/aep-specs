@@ -10,4 +10,4 @@ rotation, and trust-anchor behavior.
 
 Current identity method draft sources:
 
-- `draft-kavian-aep-did-web-identity-method-00.md`
+- `draft-kavian-aep-did-web-identity-method-01.md`

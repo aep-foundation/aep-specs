@@ -17,7 +17,7 @@
   "description": "A Platform advertising hosted identity provisioning, DID publication, delegated signing, custody, and hosted verification capabilities.",
   "drafts": [
     "draft-kavian-aep-platform-hosted-identity-01",
-    "draft-kavian-aep-did-web-identity-method-00"
+    "draft-kavian-aep-did-web-identity-method-01"
   ],
   "expected": {
     "aep_version": "1.0",

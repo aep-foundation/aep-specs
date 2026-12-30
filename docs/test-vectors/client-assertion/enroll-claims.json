@@ -4,7 +4,7 @@
   "description": "A valid baseline AEP client assertion claim set for an Enroll command.",
   "drafts": [
     "draft-kavian-agent-enrollment-protocol-05",
-    "draft-kavian-aep-did-web-identity-method-00"
+    "draft-kavian-aep-did-web-identity-method-01"
   ],
   "category": "client-assertion",
   "applicability": {

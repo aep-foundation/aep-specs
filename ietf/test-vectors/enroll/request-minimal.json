@@ -4,7 +4,7 @@
   "description": "A minimal Enroll request body with the required Agent DID, required claim, and body-carried idempotency key.",
   "drafts": [
     "draft-kavian-agent-enrollment-protocol-05",
-    "draft-kavian-aep-did-web-identity-method-00"
+    "draft-kavian-aep-did-web-identity-method-01"
   ],
   "category": "enroll",
   "applicability": {

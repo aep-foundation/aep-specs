@@ -15,7 +15,7 @@
   "description": "A Platform returns the updated public metadata for a Service-scoped Agent identity after a lifecycle state change.",
   "drafts": [
     "draft-kavian-aep-platform-hosted-identity-01",
-    "draft-kavian-aep-did-web-identity-method-00"
+    "draft-kavian-aep-did-web-identity-method-01"
   ],
   "expected": {
     "agent_did": "did:web:p.example:a:4Yf7p2xQd9",

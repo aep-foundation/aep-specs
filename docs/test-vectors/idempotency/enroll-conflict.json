@@ -4,7 +4,7 @@
   "description": "A repeated idempotency key with a different request body yields idempotency_conflict.",
   "drafts": [
     "draft-kavian-agent-enrollment-protocol-05",
-    "draft-kavian-aep-did-web-identity-method-00"
+    "draft-kavian-aep-did-web-identity-method-01"
   ],
   "category": "idempotency",
   "applicability": {

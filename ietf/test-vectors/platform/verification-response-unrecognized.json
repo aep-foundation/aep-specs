@@ -16,7 +16,7 @@
   "description": "A Platform returns a generic hosted verification failure when assertion details are not recognized or cannot be safely disclosed.",
   "drafts": [
     "draft-kavian-aep-platform-hosted-identity-01",
-    "draft-kavian-aep-did-web-identity-method-00"
+    "draft-kavian-aep-did-web-identity-method-01"
   ],
   "expected": {
     "reason": "not_recognized",

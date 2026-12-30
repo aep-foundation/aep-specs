@@ -4,7 +4,7 @@
   "description": "Core command idempotency uses one Agent-and-key scope, replays an exact request, and rejects reuse for another body or command.",
   "drafts": [
     "draft-kavian-agent-enrollment-protocol-05",
-    "draft-kavian-aep-did-web-identity-method-00"
+    "draft-kavian-aep-did-web-identity-method-01"
   ],
   "category": "idempotency",
   "applicability": {

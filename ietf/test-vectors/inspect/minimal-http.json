@@ -7,7 +7,7 @@
     "draft-kavian-aep-oauth-session-credential-05",
     "draft-kavian-aep-api-key-session-credential-05",
     "draft-kavian-aep-basic-session-credential-05",
-    "draft-kavian-aep-did-web-identity-method-00"
+    "draft-kavian-aep-did-web-identity-method-01"
   ],
   "category": "inspect",
   "applicability": {
