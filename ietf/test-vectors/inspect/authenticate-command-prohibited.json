@@ -4,7 +4,7 @@
   "description": "authenticate is an assertion operation for protected resources and is not a Service command endpoint.",
   "drafts": [
     "draft-kavian-agent-enrollment-protocol-05",
-    "draft-kavian-aep-did-web-identity-method-00"
+    "draft-kavian-aep-did-web-identity-method-01"
   ],
   "category": "inspect",
   "applicability": {

@@ -4,7 +4,7 @@
   "description": "A hosted verification request for authenticate must bind the assertion to a resource URI.",
   "drafts": [
     "draft-kavian-aep-platform-hosted-identity-01",
-    "draft-kavian-aep-did-web-identity-method-00"
+    "draft-kavian-aep-did-web-identity-method-01"
   ],
   "category": "platform",
   "applicability": {

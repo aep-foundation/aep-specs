@@ -16,7 +16,7 @@
   "description": "A Service asks a Platform to verify a hosted Agent assertion for a Service DID and AEP command.",
   "drafts": [
     "draft-kavian-aep-platform-hosted-identity-01",
-    "draft-kavian-aep-did-web-identity-method-00"
+    "draft-kavian-aep-did-web-identity-method-01"
   ],
   "expected": { "idempotency_key_header": "01J0AEPVERIFY0000000000001" },
   "id": "verification-request",

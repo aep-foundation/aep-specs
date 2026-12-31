@@ -70,11 +70,9 @@ Depending on the revised draft, update:
 Retain an old revision reference only when it intentionally identifies an immutable historical
 publication. Confirm that reason during review.
 
-When the public website contains InFlow-generated per-draft pages under `docs/draft/`, treat every
-affected page as part of the revision. Use the owning website process to regenerate those pages and
-inspect its manifest of committed outputs. AEP can publish multiple draft pages, so verify the page
-for every revised draft as well as navigation that links the complete draft set. The normal IETF
-render target does not own these pages; do not hand-edit their generated HTML.
+The public pages under `docs/draft/` come from InFlow's website templates, not from
+`make -C ietf render`. A stale template can overwrite a corrected page on the next site build.
+Do not hand-edit generated HTML.
 
 ## 5. Render The Committed Artifacts
 
@@ -88,6 +86,15 @@ make -C ietf render
 The render target creates ignored XML, text, HTML, and PDF files under `artifacts/`. It also
 regenerates the committed website index, examples, schemas, and conformance material under `docs/`.
 Review every committed generated-file change.
+
+For every revised draft, check the source template that produces its page under `docs/draft/`:
+
+1. Compare the template with the rendered draft. Check the full document name and revision,
+   publication and expiration dates, and the revision and date of each cited Internet-Draft.
+2. Correct any differences in the source template and regenerate the page with the website
+   publisher. Repeat this step if the submission date changes.
+3. Check the generated page against the rendered draft, review `docs/.inflow-manifest` and the
+   Git diff, and verify navigation and download links. Confirm unrelated draft pages are unchanged.
 
 ## 6. Validate The Revision
 

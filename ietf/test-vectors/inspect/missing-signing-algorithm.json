@@ -4,7 +4,7 @@
   "description": "A baseline AEP Service advertises both EdDSA and ES256 even when it advertises additional algorithms.",
   "drafts": [
     "draft-kavian-agent-enrollment-protocol-05",
-    "draft-kavian-aep-did-web-identity-method-00"
+    "draft-kavian-aep-did-web-identity-method-01"
   ],
   "category": "inspect",
   "applicability": {

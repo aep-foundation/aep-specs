@@ -4,7 +4,7 @@
   "description": "With an unchanged-enrollment policy, an explicit Enroll returns the existing lifecycle state without replacing the enrollment.",
   "drafts": [
     "draft-kavian-agent-enrollment-protocol-05",
-    "draft-kavian-aep-did-web-identity-method-00"
+    "draft-kavian-aep-did-web-identity-method-01"
   ],
   "category": "enroll",
   "applicability": {
